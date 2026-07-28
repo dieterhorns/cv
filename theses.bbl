@@ -1,0 +1,226 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\eprint}[2][]{\url{#2}}
+
+\bibitem{wehrmann}
+Mark Wehrmann.
+\newblock \emph{Mögliche Koinzidenz zwischen LVK-Gravitationswellenereignissen
+  und Fermi-GBM-Gammastrahlensignalen}.
+\newblock Bachelor thesis, Universit\"at Hamburg (March 2026).
+
+\bibitem{lucas}
+Lucas Wilcek.
+\newblock \emph{Flux-Dependent Variability in Gamma-Bright AGN}.
+\newblock Bachelor thesis, Universit\"at Hamburg (March 2026).
+
+\bibitem{koch}
+Leon Koch.
+\newblock \emph{Simulation of the cascade and comparison of the effect of the
+  coherence length on the cascade emission spectral energy distributions}.
+\newblock Bachelor thesis, Universit\"at Hamburg (March 2025).
+
+\bibitem{aaron}
+Aaron~Grosse Enking.
+\newblock \emph{Noise reduction in the WISPLC experiment}.
+\newblock Bachelor thesis, Universit\"at Hamburg (March 2025).
+
+\bibitem{sophie}
+Sophie Pörtner.
+\newblock \emph{Untersuchung der Gammastrahlungsquelle OP313 mit Fermi-LAT
+  während des Strahlungsausbruches 2023/2024}.
+\newblock Bachelor thesis, Universit\"at Hamburg (February 2025).
+
+\bibitem{landgraf}
+Friedrich Landgraf.
+\newblock \emph{Galactic magnetic fields for photon-ALPs conversion}.
+\newblock Bachelor thesis, Universit\"at Hamburg (September 2024).
+
+\bibitem{belgardt}
+Hanna Belgardt.
+\newblock \emph{Measurement of the Hubble constant using extra-galactic
+  background light gamma-ray attenuation}.
+\newblock Master thesis, Universit\"at Hamburg (August 2023).
+
+\bibitem{schwert_bsc}
+Leonie Schwert.
+\newblock \emph{Time-averaged HE- and VHE-Spectra of Mkn 421 and Mkn 501}.
+\newblock Bachelor thesis, Universit\"at Hamburg (June 2023).
+
+\bibitem{semmelrodt}
+Martin Semmelrodt.
+\newblock \emph{GRB221009A: Implikationen aus der Beobachtung von Photonen bei
+  Energie jenseits von 10 TeV}.
+\newblock Bachelor thesis, Universit\"at Hamburg (May 2023).
+
+\bibitem{grimm_msc}
+Ricarda Grimm.
+\newblock \emph{SQUID-Rauschmessung für das WISPLC-Experiment}.
+\newblock Bachelor thesis, Universit\"at Hamburg (April 2022).
+
+\bibitem{warda}
+Lonnika Warda.
+\newblock \emph{Untersuchung des Supernovaüberrestes RX J1713-3946 mit
+  XMM-Newton Beobachtungen im Röntgenbereich}.
+\newblock Bachelor thesis, Universit\"at Hamburg (March 2022).
+
+\bibitem{nivera}
+Jan-Philip Nivera.
+\newblock \emph{Modernisierung der Ausleseelektronik eines
+  Luftschauerexperimentes}.
+\newblock Bachelor thesis, Universit\"at Hamburg (November 2021).
+
+\bibitem{feldhusen}
+Jan-Niklas Feldhusen.
+\newblock \emph{Convolutional Neural Network for g/h separation with Cherenkov
+  Telescope images}.
+\newblock Bachelor thesis, Universit\"at Hamburg (October 2021).
+
+\bibitem{artak_bsc}
+Artak Mkrtchyan.
+\newblock \emph{Calibration and broad-band acquisition for the BRASS
+  experiment}.
+\newblock Bachelor thesis, Universit\"at Hamburg (September 2021).
+
+\bibitem{leonie_bsc}
+Leonie Eggers.
+\newblock \emph{Gamma-Energiespektrum von RX J1713-3946 mit Fermi-LAT}.
+\newblock Bachelor thesis, Universit\"at Hamburg (September 2021).
+
+\bibitem{moritz_bsc}
+Moritz Schelhas.
+\newblock \emph{Lehrexperiment Luftschauernachweis}.
+\newblock Bachelor thesis, Universit\"at Hamburg (June 2021).
+
+\bibitem{brinkmann}
+Nick Brinkmann.
+\newblock \emph{Simulation von intergalaktischen Kaskaden mit intergalaktischen
+  Magnetfeldern}.
+\newblock Bachelor thesis, Universit\"at Hamburg (June 2021).
+
+\bibitem{boettner}
+Niels Böttner.
+\newblock \emph{Zeitabhängige Gamma-Absorption an Sternen im galaktischen
+  Zentrum}.
+\newblock Bachelor thesis, Universit\"at Hamburg (March 2021).
+
+\bibitem{johannes_bsc}
+Johannes Ulrichs.
+\newblock \emph{WISP searches in open resonators}.
+\newblock Bachelor thesis, Universit\"at Hamburg (January 2021).
+
+\bibitem{can}
+Can Karabugday.
+\newblock \emph{WISPDMX als Lehrversuch}.
+\newblock Bachelor thesis, Universit\"at Hamburg (November 2020).
+
+\bibitem{harte_bsc}
+Rebecca Harte.
+\newblock \emph{Untergrundstudien für WISPDMX}.
+\newblock Bachelor thesis, Universit\"at Hamburg (July 2019).
+
+\bibitem{Ali}
+Ali Baktash.
+\newblock \emph{Analyse des Energiespektrums von PSR J1420-6048}.
+\newblock Bachelor thesis, Universit\"at Hamburg (April 2018).
+
+\bibitem{Henrik}
+Henrik Edler.
+\newblock \emph{Indirect Searches for Gamma-Rays from Self-Annihilation of
+  Heavy Dark Matter Particles with the TAIGA Experiment}.
+\newblock Bachelor thesis, Universit\"at Hamburg (April 2018).
+
+\bibitem{Ruohan}
+Ruohan Li.
+\newblock \emph{Cosmological Structure and Propagation of Gamma-rays}.
+\newblock Bachelor thesis, Universit\"at Hamburg (December 2017).
+
+\bibitem{schmitz}
+Melanie Schmitz.
+\newblock \emph{Optimierung magnetisierter Spiegel für das BRASS-Experiment}.
+\newblock Bachelor thesis, Universit\"at Hamburg (September 2017).
+
+\bibitem{hubert}
+Björn Hubert.
+\newblock \emph{Winkelausdehnung extragalaktischer Gamma-Quellen}.
+\newblock Bachelor thesis, Universit\"at Hamburg (October 2016).
+
+\bibitem{morten}
+Morten Henken.
+\newblock \emph{Die Suche nach ultraleichter Dunkler Materie mit dem
+  WISPDM-Experiment}.
+\newblock Bachelor thesis, Universit\"at Hamburg (September 2016).
+
+\bibitem{Huebner}
+André Hübner.
+\newblock \emph{Aufbau eines LED Kalibrationssystems}.
+\newblock Bachelor thesis, Universit\"at Hamburg (December 2015).
+
+\bibitem{Wehrheim}
+Daniel Wehrheim.
+\newblock \emph{Bestimmung der mittleren Pulsform des Photomultipliers ET 9352
+  KB}.
+\newblock Bachelor thesis, Universit\"at Hamburg (October 2015).
+
+\bibitem{MiriamWertz}
+Miriam Wertz.
+\newblock \emph{Photometrische Auswertung von historischen Photoplatten}.
+\newblock Bachelor thesis, Universit\"at Hamburg (September 2014).
+
+\bibitem{mangels_bsc}
+Christoph Mangels.
+\newblock \emph{Suche nach leichten Bosonen mit dem WISPDMX-Experiment}.
+\newblock Bachelor thesis, Universit\"at Hamburg (May 2014).
+
+\bibitem{albrecht_bsc}
+Friederike Albrecht.
+\newblock \emph{Gamma-Spektroskopie von fernen AGN}.
+\newblock Bachelor thesis, Universit\"at Hamburg (April 2014).
+
+\bibitem{baum}
+Sebastian Baum.
+\newblock \emph{WISPDMX: Eine direkte Suche nach Dunkler Materie mit einer 208
+  MHZ HERA-Kavität}.
+\newblock Bachelor thesis, Universit\"at Hamburg (December 2013).
+
+\bibitem{hirt}
+Alicia Hirt.
+\newblock \emph{Suche nach transienten Ereignissen mit Fermi-LAT}.
+\newblock Bachelor thesis, Universit\"at Hamburg (March 2012).
+
+\bibitem{plambeck}
+Niels Plambeck.
+\newblock \emph{Komplement\"are Analyse von Suchen nach dunkler Materie und
+  Ergebnissen von Beschleunigerphysik mit AstroFit}.
+\newblock Bachelor thesis, Universit\"at Hamburg (September 2011).
+
+\bibitem{timplath}
+Timm Plath.
+\newblock \emph{Analyse der Variabilit\"at der Langzeitlichtkurve von PKS
+  2005-489}.
+\newblock Bachelor thesis, Universit\"at Hamburg (September 2011).
+
+\bibitem{johmartin}
+Johannes Martin.
+\newblock \emph{Analyse der Variabilit\"at der Langzeitlichtkurve von Markarian
+  421}.
+\newblock Bachelor thesis, Universit\"at Hamburg (September 2011).
+
+\bibitem{haber_bach}
+Moritz Habermehl.
+\newblock \emph{Analyse von XMM-Newton-Daten aus der Richtung von Vela-X}.
+\newblock Bachelor thesis, Universit\"at Hamburg (April 2011).
+
+\bibitem{drewes}
+Jan Drewes.
+\newblock \emph{Echtzeitregelung eines optischen Systems f\"ur
+  Cherenkov-Teleskope}.
+\newblock Bachelor thesis, Universit\"at Hamburg (September 2010).
+
+\bibitem{borm}
+Katharina Borm.
+\newblock \emph{Untersuchung einer m\"oglichen Dunkle-Materie-Substruktur in
+  der Galaktischen Halo}.
+\newblock Bachelor thesis, Universit\"at Hamburg (August 2010).
+
+\end{thebibliography}
