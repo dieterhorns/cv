@@ -1,0 +1,320 @@
+\documentclass [11pt,twoside]{article}
+\usepackage{fancyhdr}
+\usepackage{qrcode}
+\usepackage[utf8]{inputenc}% replace by the encoding you are using
+\usepackage{ifpdf}
+%\usepackage[subsectionbib]{bibunits}
+\usepackage{multibib}
+%\newcites{ref,unref,books,circulars,presentations,outreach,theses,running}{Refereed publications, Selected Proceedings, 
+%	  Books,
+%	  Circulars,
+%	  Selected Presentations since 2004,
+%	  Outreach,
+%	  Theses, Ongoing theses }
+
+\newcites{phdtheses,mastertheses,theses}{Doctoral Theses, M.Sc. Theses, B.Sc.
+Theses}
+\usepackage{graphicx}
+%\usepackage[sc]{mathpazo}
+%\linespread{1.05}
+%\usepackage{}
+%\renewcommand*\rmdefault{dayroms}
+%\usepackage{tgschola}
+\usepackage{gfsdidot}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper]{geometry}
+\usepackage{color}
+\ifpdf
+  \usepackage[a4paper,hyperindex=true]{hyperref}
+\else
+  \usepackage[a4paper,dvipdfm,hyperindex=true]{hyperref}
+\fi
+\definecolor{darkblue}{rgb}{0,0,0.5}
+\hypersetup{colorlinks,linkcolor=darkblue,citecolor=darkblue}
+
+
+\begin{document}
+%\bibliographyunit[\section]
+%\defaultbibliographystyle{tt4}
+\pagestyle{fancy}
+%\baselineskip=10pt
+%\parskip=10pt
+\fancyhead[RO,LE]{\bfseries Dieter Horns}
+\renewcommand{\headrulewidth}{0.4pt}
+\def\hess{H$\cdot$E$\cdot$S$\cdot$S$\cdot$}
+% Links in pdf
+\definecolor{linkcol}{rgb}{0,0,0.4} 
+\definecolor{citecol}{rgb}{0.0,0,0.4} 
+
+% Change this to change the informations included in the pdf file
+
+\hypersetup
+{
+bookmarksopen=false,
+pdftitle="CV of Prof. Dr. Dieter Horns",
+pdfauthor="Dieter Horns", %auteur du document
+pdfsubject="", %sujet du document
+%pdftoolbar=false, %barre d'outils non visible
+pdfmenubar=true, %barre de menu visible
+pdfhighlight=/O, %effet d'un clic sur un lien hypertexte
+colorlinks=true, %couleurs sur les liens hypertextes
+pdfpagemode=None, %aucun mode de page
+pdfpagelayout=SinglePage, %ouverture en simple page
+pdffitwindow=true, %pages ouvertes entierement dans toute la fenetre
+linkcolor=linkcol, %couleur des liens hypertextes internes
+citecolor=citecol, %couleur des liens pour les citations
+urlcolor=linkcol %couleur des liens pour les url
+}
+
+
+\cfoot{\thepage}
+\pagenumbering{roman}
+ \begin{center}
+{\Large \bf CURRICULUM VITA}\\[+5pt]
+%{\Large \bf Dieter Horns} \\[+5pt]
+\end{center} 
+\begin{enumerate}
+\item {\bf Personal Details:} \\[+10pt]
+%  \begin{itemize}
+  \begin{tabular}{ll}
+% \item 
+   Name:  & Prof. Dr. Dieter Horns  \\
+  Nationality:  & German \\
+%  \item 
+   Office:  & Institute for Experimental Physics, \\
+            & Luruper Chaussee 149 (Geb. 68),\\
+            &  D-22761 Hamburg \\
+%  \item 
+%   Phone:  & +49\,40\,8998\,2202 \\
+% \item 
+% \item 
+  E-mail: &  dieter.horns@uni-hamburg.de \\
+% \end{itemize}
+% Personal URL: {\verbose http://www.desy.de/\tilde horns}\\
+  Group URL: & \qrcode[height=2cm]{https://www.physik.uni-hamburg.de/iexp/gruppe-horns.html}
+  \end{tabular}
+\medskip
+\item {\bf Professional Experience:} 
+\begin{itemize}
+\item \textbf{University Professor} (W2) at the Institute for Experimental Physics, Univ. Hamburg (since October 2007,
+permanent after positive evaluation since February 2009).
+\item \textbf{Wissenschaftlicher Assistent (C1)} and member of the
+research group on High Energy Astrophysics of Prof. A. San\-tan\-ge\-lo at the Institute for
+Astronomy and Astrophysics,  Eberhard Karls University,  T\"ubingen (December 2004--September 2007). 
+\item  \textbf{Post-doctoral position} in the High Energy Astrophysics division of Prof. H.J. V\"olk
+at the Max-Planck-Institut (MPI) f\"ur Kernphysik, Heidelberg 
+(January 2001-- December 2004). 
+\item \textbf{Ph.D. student} at the University of Hamburg (June 1997--December 2000).
+\medskip
+\end{itemize}
+%\item {\bf Education:}
+% \begin{itemize}
+% \item Ph.D. in Physics, University of Hamburg, December 2000 \\(thesis advisor: Prof. Dr. G. Heinzelmann).
+% \item Diploma in Physics, University of Hamburg, June 1997.
+% \item Physics student at the University of Hamburg (April 1991--June 1997)
+% with an interruption from November 1993--February 1995 due to civil service (``Zivildienst'') doing home care for severely handicapped.
+% \end{itemize}
+
+\item{\bf Teaching Experience:}
+\begin{itemize} 
+\item Supervision of $\approx 50$ Master/Diploma theses and $\approx 40$ Bachelor theses
+ \item Lecturing at the University of Hamburg (since summer semester 2007); regular courses include
+   introductory courses (B.Sc.) on mechanics, thermodynamics, electrodynamics, optics, nuclear and particle physics as well
+	as advanced courses on Astroparticle Physics (M.Sc.), advanced lab courses, seminars.
+ \item Lecturing at the Eberhard Karls University, T\"ubingen;
+	courses on astronomical data-analyses, galaxies, and
+	astroparticle physics  (2005--2007).
+% \item Lecturing for \textit{Saturday Morning Physics} at the MPI f\"ur Physik, Heidelberg (2003).
+ \item Tutoring at the Ruprecht-Karl University, Heidelberg (2002).
+ \item Lab courses at the University of Hamburg (1997--2000).
+% \item Various outreach activities (see Appendix).
+ \end{itemize}
+
+\medskip
+
+\item {\bf  Peer Reviewing:}
+ \begin{itemize}
+ \item Review for funding agencies (DFG, DAAD, Alexander-von-Humboldt foundation, international agencies in Russia, Poland, Kazakhstan, Italy, Netherlands).
+ \item Review for journals: A\&A, ApJ, NIM A, MNRAS, Nature, Astroparticle Physics, JCAP, Physical Review Letters, Physical Review D and others.
+ \end{itemize}
+\medskip 
+\item{\bf University related management tasks:}
+ \begin{itemize}
+   \item Chair of the selection committee for M.Sc. Physics, chair of examination committee for M.Sc. Physics
+  \item Elected deputy equal opportunity officer of the faculty (since Oct 2018), and of the department of Physics (2009-2025)
+   \item Executive director of the Institute for Experimental Physics (2012-2014, 2024-2026).
+   \item Vice executive director of the Institute for Experimental Physics (2011,2026).
+   \item Radiation safety officer (Strahlenschutzbevollm\"achtigter) for the Department of Physics (since 2010).
+   \item Member of the Studienreformkommission (since 2011) and Qualit\"atszirkel (Jan 2019).
+   \item Member of the steering board of the Department of Physics (since 2011-2013).
+   \item Member of the safety board of the Department of Physics (since 2010).
+   \item Member of the Promotionsausschuss (2010-2025).
+ \end{itemize}
+\medskip
+\item{\bf Scientific Management tasks and responsibilities:}
+ \begin{itemize}
+\item Director of the Graduate School \textit{Quantum Universe School} (since July 2019)
+\item Coordinator of Research Area \textit{Dark Matter}  for the cluster of excellence \textit{Quantum Universe } (first funding period)
+%\item Elected member of the steering committee of the cluster of excellence \textbf{Quantum Universe} (since Jan. 2019)
+\item Elected member of the Observing Committee for the H.E.S.S. collaboration (2016).
+%\item Founding member of the collaboration board of the TAIGA collaboration (since 2016)
+\item Elected member of the Komitee f\"ur Astroteilchenphysik (2013-2016).
+\item Member of the editorial board for ``Conference Papers in Astronomy and Astrophysics'' (2012-2016).
+\item Elected vice spokesperson of the SFB 676 ``Particles Strings and the Early Universe'' (2009-2014).
+\item Member of the editorial board for ``Advances in Astronomy and Astrophysics'' (2008-2018).
+\item Member of the Collaboration Board of CTA\footnote{Cherenkov telescope array} 
+\item Member of the Collaboration Board of \hess\footnote{High Energy Stereoscopic System} 
+\item Member of the publication Board and speakers bureau of \hess (2008,2012).
+\item Project manager for the \hess Phase II mirror alignment system (2006--2007).
+\item Member of the calibration team for SIMBOL-X\footnote{an imaging hard X-ray project 
+     using formation flying technique} (2006--2007).
+%
+\item Member of the eROSITA\footnote{extended Roentgen Survey with an Imaging Telescope Array} team (2006--2007).
+%
+\item Coordinator for joint multi-wavelength observations with ROTSE\footnote{Robotic Optical Transient Search Experiment} and \hess\ (2003--2011).
+%
+\item Supervisor of \hess\ mirror quality control (2001-2003).
+%
+\item Coordinator of the HEGRA observational shift and hardware support (2001-2002).
+%
+\item Chair of the HEGRA\footnote{High Energy Gamma Ray Astronomy} observation time allocation committee (1999-2002).
+\end{itemize}
+\medskip
+\item{\bf  Organization of Conferences and Meetings:}
+\begin{itemize}
+ \item Annual Fall meeting of the Deutsche Astronomische Gesellschaft (SOC), Hamburg (2012).
+ \item Annual workshops of the SFB 676.
+ \item \hess collaboration meeting (2011). 
+ \item International Workshop on Cosmic Radiation Fields (SOC), Hamburg, 2010.
+ \item International Team on ``Multiwavelength Study of Very High Energy Gamma-Ray Sources'' at the ISSI, Bern (2007/2008).
+ \item International Symposium on ``High Energy Gamma-Ray Astronomy'', Heidelberg (July 2004).
+ \item International Workshop on ``Science with 5@5'', Schloss Ringberg (Nov. 2003).
+ \item International Workshop on ``Relativistic winds and jets from compact objects'', 
+ Schloss Ringberg (Dec. 2002).
+ \item International Workshop on ``Science with \hess'', Schloss Ringberg  (Nov. 2001).
+\end{itemize}
+\medskip
+\item{\bf Publications and Supervisor activity}
+ \begin{itemize}
+ \item  $>400$ papers published in international peer-reviewed journals.
+ \item Regular outreach activities (talks for the general public, schools, teachers, press releases).
+ \item Editor of the Proceedings of ``High Energy Gamma-Ray Astronomy'', AIP Series Vol 745.
+ \item Editor of the Proceedings of ``Cosmic radiation fields'', 2010
+\item Main supervisor for $>20$ PhD theses 
+ \item Bibliometry:\\
+	\begin{tabular}{lrrr}
+                           & {ADS}     & Google scholar &  Scopus  \\
+      h-index:             & 97      & 123             &  93      \\
+      citations:           & 38\,908 & 55\,733         &  36\,106  \\
+     \end{tabular}
+ \end{itemize}
+\medskip
+\item{\bf Memberships}:
+  \begin{itemize}
+  \item International Astronomical union member (2009).
+  \item German Association of Amateur Astronomers (1996).
+  \item German Physical Society (1991).
+ \end{itemize}
+ \medskip%
+\item {\bf Awards: }
+ \begin{itemize}
+  \item Several awards for outstanding teaching by the Fachschaft Physik 
+  \item As member of the H.E.S.S. consortium: Descartes award (2006), Rossi-Award (2010).
+  \item Scholarship of the Congress Bundestag Youth exchange program (1987--1988).
+%  \item ``Jugend forscht'' second state award winner in the Mathematics/Information sciences section (Schleswig-Holstein, 1986).
+ \end{itemize}
+%\item{\bf Research interests} 
+%\begin{itemize}
+% \item Astroparticle Physics
+% \begin{itemize}
+%  \item Indirect Dark Matter Search.
+%  \item Complementarity of searches for Dark Matter at collider experiments and through astrophysical observations.
+%  \item Acceleration and Transport of Cosmic Rays.
+%  \item Gamma-ray and neutrino production in Cosmic Ray accelerators
+%  \item Origin of Ultra High Energy Cosmic Rays (UHECR)
+% \end{itemize}
+% \item  High Energy Astrophysics 
+%  \begin{itemize}
+%   \item Phenomenological interpretation of Multi-wavelength data.
+%   \item Gamma-ray and X-ray observations and data analysis.
+%   \item X-ray emission in X-ray binary systems
+%  \end{itemize}
+% \item Cosmology
+%  \begin{itemize}
+%    \item Structure Formation (Dark Matter halos).
+%    \item Evolution of diffuse IR/O background radiation fields.
+%   \end{itemize}
+% \item Design and construction of space and ground-based detectors
+%  \begin{itemize}
+%     \item New ground based gamma-ray detectors (\hess\ Phase II, CTA\footnote{Cherenkov Telescope Array}).
+%     \item Future Neutrino observatories (km3net, IceCube).
+%     \item X-ray instrumentation for future missions (SIMBOL-X, 
+%     XEUS\footnote{X-Ray Evolving Universe Spectroscopy Mission}, 
+%     eROSITA, 
+%     MIRAX\footnote{Monitor e Imageador of Raios-X}).
+%     \item Space based mission for detection of Ultra-High Energy Cosmic Rays. 
+%  \end{itemize}
+% \end{itemize}
+%\pagenumbering{latin}
+%\item \textbf{Five representative publications} (most recent listed first):
+%\begin{enumerate}
+%  \item D. Horns and M. Meyer \textit{Indications for a pair-production anomaly from the 
+%	propagation of VHE gamma-rays}, JCAP 2, 33, 2012.
+%  \item M. Meyer, D. Horns, and H.S. Zechlin \textit{The Crab nebula as a standard candle in very high-energy astrophysics}, A\&A 423, A2, 2010.
+%  \item H.E.S.S. Collaboration \textit{A low level of extragalactic background light as 
+%	revealed by $\gamma$-rays from blazars}, Nature 440, 1018, 2006.
+%  \item D. Horns, F. Aharonian, A. Santangelo, A.I.D. Hoffmann, and C. Masterson
+%\textit{Nucleonic gamma-ray production in Vela X}, A\&A 451, L51,  2006.
+%  \item D. Horns \textit{TeV $\gamma$-radiation from Dark Matter annihilation in the 
+%	Galactic center}, Physics Letters B 607, 225, 2005.
+%\end{enumerate}
+\end{enumerate}
+
+\newpage
+%
+%\nociteref{*}
+%\nociteunref{*}
+%\nocitebooks{*}
+%\nocitecirculars{*}
+%\nocitepresentations{*}
+%\nociteoutreach{*}
+\nocitephdtheses{*}
+\nocitemastertheses{*}
+\nocitetheses{*}
+%\nociterunning{*}
+%
+\pagenumbering{roman}
+\footnotesize
+%\bibliographystyleref{tt4}
+%\bibliographystyleunref{tt4}
+%\bibliographystylebooks{tt4}
+%\bibliographystylecirculars{tt4}
+%\bibliographystylepresentations{tt4}
+%\bibliographystyleoutreach{tt4}
+\bibliographystylephdtheses{tt4}
+\bibliographystylemastertheses{tt4}
+\bibliographystyletheses{tt4}
+%\bibliographystylerunning{tt4}
+%
+%\bibliographyref{ref}
+%\bibliographyunref{unref}
+%\bibliographybooks{books}
+%\bibliographycirculars{circulars}
+%\bibliographypresentations{presentations}
+%\bibliographyoutreach{outreach}
+\bibliographyphdtheses{phdtheses}
+\bibliographymastertheses{mastertheses}
+\bibliographytheses{theses}
+ \end{document}
+\bibliographyrunning{running_theses}
+\newpage
+\hfil\vrule
+\newpage
+\pagenumbering{arabic}
+\normalsize
+%\input{research_summary}
+%\input{res_state}
+%\input{teaching_statement}
+\newpage
+\end{document}
+
