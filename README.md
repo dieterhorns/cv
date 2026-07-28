@@ -1,2 +1,2 @@
 # cv
-my stupid cv
+my stupid cv. updated occasionally.
